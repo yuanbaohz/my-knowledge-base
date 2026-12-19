@@ -1,0 +1,8 @@
+.env
+.env.*
+config.json
+*.key
+*.pem
+.DS_Store
+__pycache__/
+*.py[cod]
