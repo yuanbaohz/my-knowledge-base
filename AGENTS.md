@@ -17,7 +17,7 @@
 ## 链接规范
 
 - `llms.txt` / `llms-full.txt` 中的链接一律用绝对 URL：
-  `https://raw.githubusercontent.com/yuanbaohz/my-knowledge-bas/main/...`
+  `https://raw.githubusercontent.com/yuanbaohz/my-knowledge-base/main/...`
 - 不要用相对路径，避免 AI 复制或转载后链接失效。
 
 ## 强制同步
