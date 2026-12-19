@@ -1,0 +1,10 @@
+# Yuanbao 的知识库
+
+> 公开的技术笔记与踩坑记录，涵盖 GitHub、MoviePilot 插件、AI 工具配置等主题，供 AI 助手按需检索。
+
+本知识库以原子化 Markdown 笔记组织，每篇聚焦一个主题。AI 助手可先读本索引，再按主题跟随链接读取具体笔记。需要与账号、凭据相关的内容请访问私有库。
+
+## 知识库使用
+- [让不同 AI 调用知识库](https://raw.githubusercontent.com/yuanbaohz/my-knowledge-bas/main/notes/ai-call-knowledge-base.md): 用 llms.txt、GitMCP、Gitingest 把 GitHub 仓库变成 AI 可读数据源的完整方法。
+
+Full detail: see llms-full.txt
