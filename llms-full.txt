@@ -1,0 +1,20 @@
+# Yuanbao 的知识库 - 全文版
+
+> 本文件是 llms.txt 中全部笔记的拼接全文，供需要深度摄入或 RAG 分块的 AI 使用。
+
+---
+
+## 让不同 AI 调用知识库
+
+来源: https://raw.githubusercontent.com/yuanbaohz/my-knowledge-bas/main/notes/ai-call-knowledge-base.md
+
+把知识库做成对 AI 友好的数据源，核心三要素：纯 Markdown、根目录 llms.txt 索引、MCP 或 raw 链接接入。
+
+三种调用路径：
+1. 直接贴 raw 链接给任意 AI，零配置。
+2. GitMCP: 把 github.com 换成 gitmcp.io，注册到 MCP 客户端，会优先读 llms.txt。
+3. Gitingest: 把 github.com 换成 gitingest.com，一次性把整个仓库转成文本摘要。
+
+llms.txt 格式：一个 H1 标题 + 一段 blockquote 简介 + 若干 H2 分组，组内每条是 "- [标题](绝对URL): 说明"。链接必须用绝对 URL。
+
+注意事项：公开仓库才能被以上方式零配置调用；敏感内容放私有库；每次改笔记要同步更新 llms.txt，过期索引比没有更糟。
