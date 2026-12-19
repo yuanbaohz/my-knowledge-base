@@ -6,7 +6,7 @@
 
 ## 让不同 AI 调用知识库
 
-来源: https://raw.githubusercontent.com/yuanbaohz/my-knowledge-bas/main/notes/ai-call-knowledge-base.md
+来源: https://raw.githubusercontent.com/yuanbaohz/my-knowledge-base/main/notes/ai-call-knowledge-base.md
 
 把知识库做成对 AI 友好的数据源，核心三要素：纯 Markdown、根目录 llms.txt 索引、MCP 或 raw 链接接入。
 
