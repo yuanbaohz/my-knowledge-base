@@ -1,4 +1,4 @@
-# my-knowledge-bas
+# my-knowledge-base
 
 我的公开知识库：技术笔记、踩坑记录、配置模板。纯 Markdown + `llms.txt` 索引，任何 AI 工具都能直接读取。
 
@@ -10,7 +10,7 @@
 
 **1. 直接贴 raw 链接（任何 AI 都支持）**
 
-- 索引：https://raw.githubusercontent.com/yuanbaohz/my-knowledge-bas/main/llms.txt
+- 索引：https://raw.githubusercontent.com/yuanbaohz/my-knowledge-base/main/llms.txt
 - 单篇笔记：把 `notes/` 下对应文件的 raw 链接贴给 AI 即可
 
 **2. GitMCP（Cursor / Claude / Windsurf 等 MCP 客户端）**
@@ -22,7 +22,7 @@
   "mcpServers": {
     "my-kb": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://gitmcp.io/yuanbaohz/my-knowledge-bas"]
+      "args": ["-y", "mcp-remote", "https://gitmcp.io/yuanbaohz/my-knowledge-base"]
     }
   }
 }
@@ -33,7 +33,7 @@ GitMCP 会优先读取仓库根目录的 `llms.txt`。
 **3. Gitingest（一次性投喂整个仓库）**
 
 把 `github.com` 换成 `gitingest.com`：
-https://gitingest.com/yuanbaohz/my-knowledge-bas
+https://gitingest.com/yuanbaohz/my-knowledge-base
 
 ## 仓库结构
 
